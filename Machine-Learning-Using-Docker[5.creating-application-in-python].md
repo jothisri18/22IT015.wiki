@@ -1,4 +1,5 @@
 STEP 1:INSTALL PYTHON AND CHECK VERSION
+
 ![image](https://github.com/user-attachments/assets/652a4876-8a74-4eb6-9e19-e33f2f8f6e88)
 
 STEP 2:INSTALL PIP
