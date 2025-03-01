@@ -16,3 +16,8 @@ STEP 6:CHANGING PORT[HOST_PORT(PORT THAT YOU WANT TO RUN ON):CONTAINER_PORT(CURR
 
 ![image](https://github.com/user-attachments/assets/cb89cb59-9542-421d-82b3-bb318d27a56b)
 ![image](https://github.com/user-attachments/assets/0b74d5a6-c9b4-4452-9107-3f0d6713f769)
+STEP 7:LOGIN AND LOGOUT IN DOCKER HUB
+login:![image](https://github.com/user-attachments/assets/c15dd42c-1b6d-448a-ab9e-f53e1a40cae1)
+logout:![image](https://github.com/user-attachments/assets/c9ec00cc-c19e-4ab4-a4e2-5397372def83)
+
+
