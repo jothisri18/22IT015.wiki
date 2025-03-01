@@ -8,4 +8,11 @@
 # STEP 4:VIEWING THE CONTAINER
 ![image](https://github.com/user-attachments/assets/fea421e1-2549-4c1e-ad40-da881e15da01)
 
+# STEP 5: RUNNING IN LOCALHOST (BY ASSIGNNING PORT)
 
+![image](https://github.com/user-attachments/assets/21c01e76-4373-4aab-bb67-781cb805fa59)
+![image](https://github.com/user-attachments/assets/3147f830-0947-4f8a-bcca-e5a6ee6dde68)
+STEP 6:CHANGING PORT[HOST_PORT(PORT THAT YOU WANT TO RUN ON):CONTAINER_PORT(CURRENTLY RUNNING PORT)]
+
+![image](https://github.com/user-attachments/assets/cb89cb59-9542-421d-82b3-bb318d27a56b)
+![image](https://github.com/user-attachments/assets/0b74d5a6-c9b4-4452-9107-3f0d6713f769)
