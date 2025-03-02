@@ -23,6 +23,9 @@ docker build: Starts the Docker image build process.
 # STEP 3: PUSHING THE DOCKER IMAGE INTO DOCKERHUB(1.LOGIN)
 
 ![image](https://github.com/user-attachments/assets/0a3784fe-8d0b-4c29-9413-bf068df19253)
+![image](https://github.com/user-attachments/assets/0a828625-0ea9-4b8a-a959-b84c3cf58662)
+![image](https://github.com/user-attachments/assets/b60f7a09-ced6-40a0-8fb0-71018ccc6d82)
+
 
 
 
