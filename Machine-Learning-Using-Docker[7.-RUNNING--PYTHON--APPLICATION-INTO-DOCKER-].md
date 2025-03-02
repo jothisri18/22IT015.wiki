@@ -20,7 +20,7 @@ docker build: Starts the Docker image build process.
 . (dot): Tells Docker to look for the Dockerfile in the current directory.
 
 ![image](https://github.com/user-attachments/assets/6456eac6-3215-433f-b2ca-b152a9abfa5e)
-# STEP 3: PUSHING THE DOCKER IMAGE INTO DOCKERHUB(1.LOGIN)
+# STEP 3: PUSHING THE DOCKER IMAGE INTO DOCKERHUB
 
 ![image](https://github.com/user-attachments/assets/0a3784fe-8d0b-4c29-9413-bf068df19253)
 ![image](https://github.com/user-attachments/assets/0a828625-0ea9-4b8a-a959-b84c3cf58662)
