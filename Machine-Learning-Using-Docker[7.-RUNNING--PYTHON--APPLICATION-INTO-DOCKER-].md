@@ -26,6 +26,19 @@ docker build: Starts the Docker image build process.
 ![image](https://github.com/user-attachments/assets/0a828625-0ea9-4b8a-a959-b84c3cf58662)
 ![image](https://github.com/user-attachments/assets/b60f7a09-ced6-40a0-8fb0-71018ccc6d82)
 
+# STEP 4:PUTTING THE DOCKER IMAGE INTO DOCKER COMPOSE(TO ACCESS THE MULTIPLE IMAGE )
+`docker compose up -d`
+![image](https://github.com/user-attachments/assets/ba650d4d-ac82-48f0-a580-19297cc3301e)
+
+**_`Running them in localhost`_**
+jothisri image 
+![image](https://github.com/user-attachments/assets/d673d5bb-b258-4c45-bb02-d1f67ae1520f)
+kirthika image
+![image](https://github.com/user-attachments/assets/98a66a52-9dad-4097-bf25-7c3a575cfd17)
+
+
+
+
 
 
 
